@@ -1,0 +1,4 @@
+Model,RMSE,MAE,R2
+Ridge Regression,16.3042,11.5958,0.3699
+Random Forest Regressor,17.8081,13.9939,0.2483
+XGBoost Regressor,15.5204,11.2239,0.429
